@@ -1,6 +1,6 @@
 import os
 
-TEXT = "By 2027 your car will diagnose itself, order its parts and book its service, then leave you swearing at one rusted bolt that will not move."
+TEXT = "By 2027 your car will diagnose itself, order its parts and book its service, then leave you swearing at one rusted bolt that won't budge."
 
 
 def main():
